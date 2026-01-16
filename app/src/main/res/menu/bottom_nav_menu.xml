@@ -1,0 +1,18 @@
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <item
+        android:id="@+id/nav_movies"
+        android:title="Movies"
+        android:icon="@android:drawable/ic_media_play"/>
+
+    <item
+        android:id="@+id/nav_favourites"
+        android:title="Favourites"
+        android:icon="@android:drawable/btn_star"/>
+
+    <item
+        android:id="@+id/nav_watchlist"
+        android:title="Watchlist"
+        android:icon="@android:drawable/ic_menu_save"/>
+
+</menu>
