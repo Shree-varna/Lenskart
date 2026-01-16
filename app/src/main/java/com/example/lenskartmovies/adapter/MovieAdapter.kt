@@ -1,12 +1,14 @@
-package com.example.yourapp  // Make sure this matches your package name
+  // Make sure this matches your package name
 
+  package com.example.lenskartmovies
+// keep this as your current package package com.example.lenskartmovies
 import android.view.LayoutInflater
 import android.view.View
 import android.view.ViewGroup
 import android.widget.TextView
 import androidx.recyclerview.widget.RecyclerView
 
-class MovieAdapter(private val movies: List<String>) :
+  class MovieAdapter(private val movies: List<String>) :
     RecyclerView.Adapter<MovieAdapter.MovieViewHolder>() {
 
     // ViewHolder class
